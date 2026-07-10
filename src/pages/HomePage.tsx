@@ -123,7 +123,7 @@ export default function HomePage() {
           <FeaturesRevealCardsBento
       tag="Services"
       title="Comprehensive Capabilities"
-      description="I build websites for businesses. Price range: $1000-$3000."
+      description="We build custom, high-performance websites for businesses looking to increase their online presence, generate more leads, and convert visitors into customers. Projects typically range from $1,000 to $3,000, depending on the features and complexity."
       items={[
         {
           title: "Mobile First Design",
