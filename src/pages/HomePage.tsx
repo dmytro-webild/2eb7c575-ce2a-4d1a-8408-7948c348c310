@@ -285,8 +285,8 @@ export default function HomePage() {
       tag="Get in Touch"
       text="Ready to bring your digital vision to life? Let's talk."
       primaryButton={{
-        text: "Book a Consultation",
-        href: "#",
+        text: "Email demeka120@gmail.com",
+        href: "mailto:demeka120@gmail.com",
       }}
       secondaryButton={{
         text: "Call 0899625996",
