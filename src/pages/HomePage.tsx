@@ -289,8 +289,8 @@ export default function HomePage() {
         href: "#",
       }}
       secondaryButton={{
-        text: "Email Us",
-        href: "mailto:hello@dave.digital",
+        text: "Call 0899625996",
+        href: "tel:0899625996",
       }}
       textAnimation="slide-up"
     />
