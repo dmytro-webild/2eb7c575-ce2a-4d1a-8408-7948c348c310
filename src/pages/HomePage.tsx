@@ -123,7 +123,7 @@ export default function HomePage() {
           <FeaturesRevealCardsBento
       tag="Services"
       title="Comprehensive Capabilities"
-      description="A full suite of digital solutions to accelerate your growth."
+      description="I build websites for businesses. Price range: $1000-$3000."
       items={[
         {
           title: "Mobile First Design",
